@@ -1,0 +1,6 @@
+{
+    "homeNavAutomobile": ".main-navigation #nav_automobile",
+    "homeNavTruck": ".main-navigation #nav_truck",
+    "homeNavMotorcycle": ".main-navigation #nav_motorcycle",
+    "homeNavCamper": ".main-navigation #nav_camper"
+}

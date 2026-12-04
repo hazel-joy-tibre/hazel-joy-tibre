@@ -1,0 +1,4 @@
+{
+    "priceOptionUltimate": "#priceTable > tfoot > tr > th.group > label:nth-child(4) > span",
+    "priceOptionNextButton": "#nextsendquote"
+}

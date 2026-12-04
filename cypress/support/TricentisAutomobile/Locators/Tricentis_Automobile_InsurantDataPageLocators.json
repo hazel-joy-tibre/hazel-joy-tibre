@@ -1,0 +1,18 @@
+{
+    "insurantFirstName": "#firstname",
+    "insurantLastName": "#lastname",
+    "insurantBirthDate": "#birthdate",
+    "insurantGenderMale": "#gendermale",
+    "insurantGenderFemale": "#genderfemale",
+    "insurantStreetAddress": "#streetaddress",
+    "insurantCountry": "#country",
+    "insurantZipCode": "#zipcode",
+    "insurantCity": "#city",
+    "insurantOccupation": "#occupation",
+    "insurantHobbiesSpeeding": "#speeding",
+    "insurantHobbiesBungeeJumping": "#bungeejumping",
+    "insurantHobbiesCliffDiving": "#cliffdiving",
+    "insurantHobbiesSkydiving": "#skydiving",
+    "insurantHobbiesOther": "#other",
+    "insurantNextButton": "#nextenterproductdata"
+}

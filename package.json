@@ -1,0 +1,28 @@
+{
+  "name": "cypresstraining",
+  "version": "1.0.0",
+  "description": "Cypress Demo",
+  "keywords": [
+    "test",
+    "cypress",
+    "automation",
+    "framework"
+  ],
+  "license": "ISC",
+  "author": "hazeljoytibre",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "cypress": "^16.5.0",
+    "cypress-xpath": "^2.0.1"
+  },
+  "allowScripts": {
+    "cypress@16.5.0": true
+  },
+  "devDependencies": {
+    "cypress-mochawesome-reporter": "^5.0.0"
+  }
+}

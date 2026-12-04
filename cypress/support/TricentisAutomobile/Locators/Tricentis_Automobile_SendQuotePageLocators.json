@@ -1,0 +1,10 @@
+{
+    "sendQuoteEmail": "#email",
+    "sendQuotePhone": "#phone",
+    "sendQuoteUsername": "#username",
+    "sendQuotePassword": "#password",
+    "sendQuoteConfirmPassword": "#confirmpassword",
+    "sendQuoteSendButton": "#sendemail",
+    "sendQuoteSuccessMessage": "body > div.sweet-alert.showSweetAlert.visible > h2",
+    "sendQuoteSuccessOkButton": "body > div.sweet-alert.showSweetAlert.visible > div.sa-button-container > div > button"
+}

@@ -1,0 +1,43 @@
+{
+"homeHeader_Automobile": "Automobile",
+"homeHeader_Truck": "Truck",
+"homeHeader_Motorcycle": "Motorcycle",
+"homeHeader_Camper": "Camper",
+
+"automobileHeader_Vehicle": "Enter Vehicle Data",
+"automobileHeader_Insurant": "Enter Insurant Data",
+"automobileHeader_Product": "Enter Product Data",
+"automobileHeader_Price": "Select Price Option",
+"automobileHeader_SendQuote": "Send Quote",
+
+"automobile_Vehicle_Make": "Porsche",
+"automobile_Vehicle_EnginePerformance": "1600",
+"automobile_Vehicle_DateOfManufacture": "11/25/1987",
+"automobile_Vehicle_NumberOfSeats": "5",
+"automobile_Vehicle_FuelType": "Diesel",
+"automobile_Vehicle_ListPrice": "9000",
+"automobile_Vehicle_LicensePlateNumber": "AVO 1234",
+"automobile_Vehicle_AnnualMileage": "85000",
+
+"automobile_Insurant_FirstName": "Hazel",
+"automobile_Insurant_LastName": "Tibre",
+"automobile_Insurant_BirthDate": "12/19/1997",
+"automobile_Insurant_StreetAddress": "123 St. Test",
+"automobile_Insurant_Country": "Philippines",
+"automobile_Insurant_ZipCode": "3023",
+"automobile_Insurant_City": "Manila",
+"automobile_Insurant_Occupation": "Employee",
+
+"automobile_Product_StartDate": "05/11/2027",
+"automobile_Product_InsuranceSum": "5.000.000,00",
+"automobile_Product_MeritRating": "Bonus 1",
+"automobile_Product_DamageInsurance": "Full Coverage",
+"automobile_Product_CourtesyCar": "Yes",
+
+"automobile_SendQuote_Email": "hazel.nut7991@gmail.com",
+"automobile_SendQuote_Username": "hazeljoytibre",
+"automobile_SendQuote_Password": "Hazel123",
+"automobile_SendQuote_ConfirmPassword": "Hazel123",
+
+"automobile_SendQuote_SuccessMessage": "Sending e-mail success!"
+}

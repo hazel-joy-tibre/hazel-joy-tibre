@@ -1,0 +1,16 @@
+{
+    "automobileHeader_Vehicle": "#entervehicledata",
+    "automobileHeader_Insurant": "#enterinsurantdata",
+    "automobileHeader_Product": "#enterproductdata",
+    "automobileHeader_Price": "#selectpriceoption",
+    "automobileHeader_SendQuote": "#sendquote",
+    "vehicleMakeSelector": "#make",
+    "vehicleEnginePerformance": "#engineperformance",
+    "vehicleDateOfManufacture": "#dateofmanufacture",
+    "vehicleNumberOfSeatsSelector": "#numberofseats",
+    "vehicleFuelTypeSelector": "#fuel",
+    "vehicleListPrice": "#listprice",
+    "vehicleLicensePlateNumber": "#licenseplatenumber",
+    "vehicleAnnualMileage": "#annualmileage",
+    "vehicleNextButton": "#nextenterinsurantdata"
+}

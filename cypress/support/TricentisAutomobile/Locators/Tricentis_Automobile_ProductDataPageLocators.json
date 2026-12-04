@@ -1,0 +1,9 @@
+{
+    "productStartDate": "#startdate",
+    "productInsuranceSum": "#insurancesum",
+    "productMeritRating": "#meritrating",
+    "productDamageInsurance": "#damageinsurance",
+    "productOptionalProducts_Legal": "#LegalDefenseInsurance",
+    "productCourtesyCar": "#courtesycar",
+    "productNextButton": "#nextselectpriceoption"
+}
