@@ -33,7 +33,7 @@ const productData = new ProductDataPage();
 const priceOption = new PriceOptionPage();
 const sendQuote = new SendQuotePage();
 
-describe ('finalAssessment', function(){
+describe ('finalTricentisE2ERun', function(){
     before(function () {
         cy.visit("https://sampleapp.tricentis.com/101/");
         cy.log("TestName: Successful purchase of items");
