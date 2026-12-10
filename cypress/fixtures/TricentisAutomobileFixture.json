@@ -19,9 +19,9 @@
 "automobile_Vehicle_LicensePlateNumber": "AVO 1234",
 "automobile_Vehicle_AnnualMileage": "85000",
 
-"automobile_Insurant_FirstName": "Hazel",
-"automobile_Insurant_LastName": "Tibre",
-"automobile_Insurant_BirthDate": "12/19/1997",
+"automobile_Insurant_FirstName": "Mikai",
+"automobile_Insurant_LastName": "Nesus",
+"automobile_Insurant_BirthDate": "12/12/2000",
 "automobile_Insurant_StreetAddress": "123 St. Test",
 "automobile_Insurant_Country": "Philippines",
 "automobile_Insurant_ZipCode": "3023",
@@ -34,10 +34,10 @@
 "automobile_Product_DamageInsurance": "Full Coverage",
 "automobile_Product_CourtesyCar": "Yes",
 
-"automobile_SendQuote_Email": "hazel.nut7991@gmail.com",
-"automobile_SendQuote_Username": "hazeljoytibre",
-"automobile_SendQuote_Password": "Hazel123",
-"automobile_SendQuote_ConfirmPassword": "Hazel123",
+"automobile_SendQuote_Email": "mikai.sample@gmail.com",
+"automobile_SendQuote_Username": "mikainesus",
+"automobile_SendQuote_Password": "Mikai123",
+"automobile_SendQuote_ConfirmPassword": "Mikai123",
 
 "automobile_SendQuote_SuccessMessage": "Sending e-mail success!"
 }
