@@ -1,21 +1,13 @@
 <h1 align="center">Hi 👋, I'm Hazel Joy Tibre</h1>
-<h3 align="center">Quality Engineering Senior Analyst | Manual Software Tester | Exploring Test Automation</h3>
+<h3 align="center">Senior Quality Engineering Analyst | ISTQB® CTFL | Manual & Automation QA</h3>
 
-- 🔭 I’m currently working on **Building my QA testing portfolio with sample test cases, bug reports, and hands-on testing projects.**
-
-- 🌱 I’m currently learning **Tricentis Tosca, API Testing, Test Automation, and Salesforce Testing**
-
-- 👯 I’m looking to collaborate on **Open-source QA projects, manual testing, and beginner-friendly test automation projects.**
-
-- 👨‍💻 All of my projects are available at [https://github.com/hazel-joy-tibre/hazel-joy-tibre](https://github.com/hazel-joy-tibre/hazel-joy-tibre)
-
-- 💬 Ask me about **Manual Testing, Functional Testing, Regression Testing, Test Case Design, Defect Management, Agile Testing**
-
-- 📫 How to reach me **hazeljoycorpuztibre19@gmail.com**
-
-- 📄 Know about my experiences [https://canva.link/hazel-joy-tibre](https://canva.link/hazel-joy-tibre)
-
-- ⚡ Fun fact **I enjoy solving Rubik's cubes, from 2x2 all the way to 5x5!**
+- 🗂️ **Explore my full QA Portfolio (Test Plans, Jira Defects, Exploratory Video & Cypress Reports):** (https://artistic-scene-5c8.notion.site/Hazel-Joy-Tibre-Senior-Quality-Engineering-Analyst-420509d6bd4d8055be16c21f03dbab9b)
+- 🔭 **Currently working on:** Building end-to-end QA test artifacts, Jira-style defect workflows, and Cypress UI automation suites.
+- 🌱 **Hands-on Automation Training:** Cypress (JavaScript / Page Object Model), Tricentis Tosca, Selenium, Katalon Studio, and Worksoft Certify.
+- 💬 **Ask me about:** Functional Testing, Regression Testing, Smoke & Exploratory Testing, Test Case Design, Defect Management (Jira), and Agile Scrum Testing.
+- 📄 **Resume & Work Experience:** (https://canva.link/hazel-joy-tibre](https://canva.link/hazel-joy-tibre)
+- 📫 **Reach me at:** hazeljoycorpuztibre19@gmail.com
+- ⚡ **Fun fact:** I enjoy solving Rubik's cubes, from 2x2 all the way to 5x5!
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
