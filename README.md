@@ -5,7 +5,7 @@
 - 🔭 **Currently working on:** Building end-to-end QA test artifacts, Jira-style defect workflows, and Cypress UI automation suites.
 - 🌱 **Hands-on Automation Training:** Cypress (JavaScript / Page Object Model), Tricentis Tosca, Selenium, Katalon Studio, and Worksoft Certify.
 - 💬 **Ask me about:** Functional Testing, Regression Testing, Smoke & Exploratory Testing, Test Case Design, Defect Management (Jira), and Agile Scrum Testing.
-- 📄 **Resume & Work Experience:** (https://canva.link/hazel-joy-tibre](https://canva.link/hazel-joy-tibre)
+- 📄 **Resume & Work Experience:** [(https://canva.link/hazel-joy-tibre](https://canva.link/hazel-joy-tibre)](https://canva.link/liebhob9qtjrpls)
 - 📫 **Reach me at:** hazeljoycorpuztibre19@gmail.com
 - ⚡ **Fun fact:** I enjoy solving Rubik's cubes, from 2x2 all the way to 5x5!
 
